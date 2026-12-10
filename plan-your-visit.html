@@ -9,7 +9,10 @@
   <a href="#main">Skip to main content</a>
   
   <header>
-    <nav>
+    <p class="site-title">Wisconsin Craft Beer</p>
+  </header>
+
+  <nav>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="trail-stops.html">Trail Stops</a></li>
@@ -17,6 +20,57 @@
         <li><a href="gallery.html">Gallery</a></li>
       </ul>
     </nav>
-  </header>
+
+  <main id="main">
+    <h2>Plan Your Visit</h2>
+    <p>Fill out the form below to get an itinerary for the Wisconsin Craft Beer &amp; Cheese Trail.</p>
+    
+    <form action="#" method="post">
+      <p>
+        <label for="fullName">Full Name</label><br>
+        <input type="text" id="fullName" name="fullName" required placeholder="First Last">
+      </p>
+      <p>
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email" required placeholder="joe@example.com">
+      </p>
+      <p>
+        <label for="phone">Phone Number</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="555-555-5555">
+      </p>
+      <p>
+        <label for="partySize">Party Size</label><br>
+        <input type="number" id="partySize" name="partySize" min="1" max="20" value="2">
+      </p>
+      
+      <fieldset>
+        <legend>Which type of stop interests you most?</legend>
+        <p>
+          <input type="radio" id="brewery" name="interest" value="Brewery" required>
+          <label for="brewery">Brewery</label>
+        </p>
+        <p>
+          <input type="radio" id="creamery" name="interest" value="Creamery">
+          <label for="creamery">Creamery</label>
+        </p>
+        <p>
+          <input type="radio" id="both" name="interest" value="Both">
+          <label for="both">Both</label>
+        </p>
+      </fieldset>
+      
+      <p>
+        <label for="comments">Additional Comments or Preferences</label><br>
+        <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Any dietary needs or specific stops you want to include?"></textarea>
+      </p>
+      <p>
+        <button type="submit">Request Itinerary</button>
+      </p>
+    </form>
+  </main>
+  
+  <footer>
+    <p>&copy; 2026 Wisconsin Craft Beer &amp; Cheese Trail</p>
+  </footer>
 </body>
 </html> 
